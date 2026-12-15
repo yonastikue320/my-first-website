@@ -1,3 +1,3 @@
-function showMessage() {
-    alert("Hello! Welcome to my website.");
+function showImage() {
+    document.getElementById("myImage").style.display = "block";
 }
